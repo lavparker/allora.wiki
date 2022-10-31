@@ -14,7 +14,6 @@ Please check out Allora here! (https://git.heroku.com/allora-mern.git)
 
 # Project Design Documents
 
-- placeholder for live link
 - [Background](background-and-overview)
 - [MVP list](functionality-and-mvp)
 - [Sample state](sample-state)
